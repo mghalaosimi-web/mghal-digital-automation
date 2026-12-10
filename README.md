@@ -235,7 +235,7 @@ This is a source-level component map, not proof that every service has been depl
 
 ### 7. Technology Stack
 
-- Node.js `>=22.12.0 <23.0.0`
+- Node.js `22.23.4` as declared in the root package manifest; CI uses `22.12.0`, while the legacy Volta field lists `20.17.0`. Align these values before release.
 - pnpm `10.6.1`
 - TypeScript
 - Next.js / React

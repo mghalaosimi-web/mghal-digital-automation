@@ -171,6 +171,8 @@
 ### 19. روابط المشروع والمطور
 
 - [M.GH.AL Digital Automation repository](https://github.com/mghalaosimi-web/mghal-digital-automation)
+- [Related: M.GH.AL Digital OS](https://github.com/mghalaosimi-web/mghal-digital-os)
+- [Related: M.GH.AL Content Studio](https://github.com/mghalaosimi-web/mghal-content-os)
 - [Original Postiz repository](https://github.com/gitroomhq/postiz-app)
 - [M.GH.AL GitHub](https://github.com/mghalaosimi-web)
 - [Official Portfolio](https://mghalaosimi-web.vercel.app)

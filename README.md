@@ -345,18 +345,30 @@ The following images are existing Postiz upstream screenshots retained in the re
 - M.GH.AL identification cover: [assets/mghal-digital-automation-cover.svg](assets/mghal-digital-automation-cover.svg)
 - Inherited architecture map: [docs/diagrams/inherited-architecture.svg](docs/diagrams/inherited-architecture.svg)
 - Existing screenshots remain unchanged under `.github/assets/`.
-### 19. Project and Developer Links
-
-- [M.GH.AL Digital Automation repository](https://github.com/mghalaosimi-web/mghal-digital-automation)
-- [Original Postiz repository](https://github.com/gitroomhq/postiz-app)
-- [M.GH.AL GitHub](https://github.com/mghalaosimi-web)
-- [Official Portfolio](https://mghalaosimi-web.vercel.app)
-- [LinkedIn](https://www.linkedin.com/in/mohammed-alaosimi-038155443/)
-- [ORCID](https://orcid.org/0009-0000-6007-3170)
-- [Credly](https://www.credly.com/users/mohammed-ghaleb-al-aosimi)
 
 ---
 
-<p align="center"><strong>Part of the M.GH.AL Ecosystem</strong></p>
-<p align="center">Developed and maintained under the M.GH.AL technology ecosystem by Mohammed Ghaleb Alaosimi.</p>
-<p align="center">جزء من منظومة M.GH.AL التقنية — تطوير وصيانة Mohammed Ghaleb Alaosimi.</p>
+## M.GH.AL Technology Ecosystem | منظومة M.GH.AL التقنية
+
+**Part of the M.GH.AL Technology Ecosystem**  
+**Developed and maintained by Mohammed Ghaleb Alaosimi (M.GH.AL).**
+
+An independent project identity within the M.GH.AL technology ecosystem.
+
+> **Source and licensing boundary:** This repository contains the upstream Postiz codebase and related M.GH.AL documentation/evolution planning. Original Postiz authorship and the AGPL-3.0 license remain acknowledged. This attribution does not claim exclusive ownership of upstream or derivative code, nor does it grant a separate commercial license.
+
+### Official Developer & Contact Links | الروابط الرسمية للمطور
+
+- **Official Portfolio:** https://mghalaosimi-web.vercel.app
+- **GitHub:** https://github.com/mghalaosimi-web
+- **LinkedIn:** https://www.linkedin.com/in/mohammed-alaosimi-038155443/
+- **ORCID:** https://orcid.org/0009-0000-6007-3170
+- **Credly:** https://www.credly.com/users/mohammed-ghaleb-al-aosimi
+- **Instagram:** https://www.instagram.com/q_v94/
+- **TikTok:** https://www.tiktok.com/@m.gh.al.2006
+
+---
+
+<p align="center"><strong>Part of the M.GH.AL Technology Ecosystem</strong></p>
+<p align="center">Developed and maintained by <strong>Mohammed Ghaleb Alaosimi</strong>.</p>
+<p align="center">جزء من منظومة M.GH.AL التقنية — تطوير وصيانة محمد غالب العصيمي.</p>

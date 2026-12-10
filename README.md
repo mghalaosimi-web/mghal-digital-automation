@@ -1,198 +1,360 @@
-<p align="center">
-  <a href="https://postiz.com/" target="_blank">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/765e9d72-3ee7-4a56-9d59-a2c9befe2311">
-    <img alt="Postiz Logo" src="https://github.com/user-attachments/assets/f0d30d70-dddb-4142-8876-e9aa6ed1cb99" width="280"/>
-  </picture>
-  </a>
-</p>
+<p align="center"><img src="assets/mghal-digital-automation-cover.svg" alt="M.GH.AL Digital Automation — project cover" width="100%"/></p>
 
-<p align="center">
-<a href="https://opensource.org/license/agpl-v3">
-  <img src="https://img.shields.io/badge/License-AGPL%203.0-blue.svg" alt="License">
-</a>
-</p>
+![Source](https://img.shields.io/badge/source-Postiz%20%2F%20GitRoomHQ-0B1220?style=flat-square) ![License](https://img.shields.io/badge/license-AGPL--3.0-D4AF37?style=flat-square) ![Status](https://img.shields.io/badge/status-upstream%20snapshot%20%2F%20restructuring%20planned-0B1220?style=flat-square)
 
-<div align="center">
-  <strong>
-    <a href="https://postiz.com">Postiz</a> is a social media management platform for scheduling, automating, and analyzing your content.
-    
-  Use Postiz Cloud for a fully managed experience, or deploy the open-source edition on your own infrastructure.
-  </strong>
-</div>
+[العربية](#العربية) · [English](#english)
 
-<p align="center">
-  <br />
-  <a href="https://docs.postiz.com" rel="dofollow"><strong>Explore the docs »</strong></a>
-  <br />
+> **Important identity and licensing notice:** This repository currently contains the Postiz open-source codebase. It is not yet an independently developed M.GH.AL product. The original project and its AGPL-3.0 obligations remain acknowledged. The planned M.GH.AL product evolution is a future direction, not a claim of completed rebranding, independent ownership, or a proprietary commercial release.
 
-  <br />
-  <a href="https://youtube.com/@postizofficial" rel="dofollow"><strong>Watch the YouTube Tutorials»</strong></a>
-  <br />
-</p>
+---
 
-<p align="center">
-  <a href="https://platform.postiz.com">Register</a>
-  ·
-  <a href="https://discord.postiz.com">Join Our Discord (devs only)</a>
-  ·
-  <a href="https://docs.postiz.com/public-api">Public API</a><br />
-</p>
-<p align="center">
-  <a href="https://www.npmjs.com/package/@postiz/node">NodeJS SDK</a>
-  ·
-  <a href="https://www.npmjs.com/package/n8n-nodes-postiz">N8N custom node</a>
-  ·
-  <a href="https://apps.make.com/postiz">Make.com integration</a>
-</p>
+## العربية
 
-<br />
+### 1. هوية المشروع
 
-<p align="center"><strong>Schedule posts to:</strong></p>
-<div class="flex" align="center">
-  <img alt="Instagram" src="https://postiz.com/svgs/socials/Instagram.svg" width="32">
-  <img alt="Youtube" src="https://postiz.com/svgs/socials/Youtube.svg" width="32">
-  <img alt="Dribbble" src="https://postiz.com/svgs/socials/Dribbble.svg" width="32">
-  <img alt="Linkedin" src="https://postiz.com/svgs/socials/Linkedin.svg" width="32">
-  <img alt="Reddit" src="https://postiz.com/svgs/socials/Reddit.svg" width="32">
-  <img alt="TikTok" src="https://postiz.com/svgs/socials/TikTok.svg" width="32">
-  <img alt="Facebook" src="https://postiz.com/svgs/socials/Facebook.svg" width="32">
-  <img alt="Pinterest" src="https://postiz.com/svgs/socials/Pinterest.svg" width="32">
-  <img alt="Threads" src="https://postiz.com/svgs/socials/Threads.svg" width="32">
-  <img alt="X" src="https://postiz.com/svgs/socials/X.svg" width="32">
-  <img alt="Slack" src="https://postiz.com/svgs/socials/Slack.svg" width="32">
-  <img alt="Discord" src="https://postiz.com/svgs/socials/Discord.svg" width="32">
-  <img alt="Mastodon" src="https://postiz.com/svgs/socials/Mastodon.svg" width="32">
-  <img alt="Bluesky" src="https://postiz.com/svgs/socials/Bluesky.svg" width="32">
-</div>
+- **الاسم ضمن منظومة M.GH.AL:** M.GH.AL Digital Automation
+- **الأصل البرمجي الحالي:** Postiz
+- **المالك الإداري لهذا المستودع:** حساب M.GH.AL GitHub
+- **المصدر الأصلي:** [GitroomHQ / postiz-app](https://github.com/gitroomhq/postiz-app)
+- **الترخيص الموجود في جذر المستودع:** GNU AGPL v3.0
+- **الحالة:** نسخة مصدر مفتوح موروثة من Postiz؛ إعادة الهيكلة المستقلة مخططة ولم تُنفذ بعد.
+- **الانتماء:** Part of the M.GH.AL Ecosystem
 
-<p align="center"><strong>With your favorite AI agent:</strong></p>
-<div class="flex" align="center">
-  <a href="https://postiz.com/chatgpt" title="ChatGPT"><img alt="ChatGPT" src=".github/agents/chatgpt.svg" width="32"></a>
-  <a href="https://postiz.com/claude" title="Claude"><img alt="Claude" src=".github/agents/claude.svg" width="32"></a>
-  <a href="https://postiz.com/claude-code" title="Claude Code"><img alt="Claude Code" src=".github/agents/claude-code.svg" width="32"></a>
-  <a href="https://postiz.com/codex" title="Codex"><img alt="Codex" src=".github/agents/codex.svg" width="32"></a>
-  <a href="https://postiz.com/cursor" title="Cursor"><img alt="Cursor" src=".github/agents/cursor.svg" width="32"></a>
-  <a href="https://postiz.com/openclaw" title="OpenClaw"><img alt="OpenClaw" src=".github/agents/openclaw.svg" width="32"></a>
-  <a href="https://postiz.com/hermes" title="Hermes Agent"><img alt="Hermes Agent" src=".github/agents/hermes-agent.svg" width="32"></a>
-  <a href="https://postiz.com/grok-bot" title="Grok Bot"><img alt="Grok Bot" src=".github/agents/grok-bot.svg" width="32"></a>
-  <a href="https://postiz.com/grok-build" title="Grok Build"><img alt="Grok Build" src=".github/agents/grok-build.svg" width="32"></a>
-  <a href="https://postiz.com/muse" title="Muse"><img alt="Muse" src=".github/agents/muse.svg" width="32"></a>
-  <a href="https://postiz.com/perplexity-computer" title="Perplexity Computer"><img alt="Perplexity Computer" src=".github/agents/perplexity-computer.svg" width="32"></a>
-  <a href="https://postiz.com/nanoclaw" title="nanoclaw"><img alt="nanoclaw" src=".github/agents/nanoclaw.svg" width="32"></a>
-  <a href="https://postiz.com/paperclip" title="Paperclip"><img alt="Paperclip" src=".github/agents/paperclip.svg" width="32"></a>
-  <a href="https://postiz.com/mcp" title="MCP Server"><img alt="MCP Server" src=".github/agents/mcp-server.svg" width="32"></a>
-  <a href="https://postiz.com/agent" title="AI Agents CLI"><img alt="AI Agents CLI" src=".github/agents/ai-agents-cli.svg" width="32"></a>
-</div>
+### 2. نظرة عامة والخلفية
 
-<br />
+يرتبط هذا المستودع بمشروع Postiz لإدارة المحتوى والحسابات الاجتماعية وجدولة المنشورات والأتمتة والتحليلات. فحص GitHub يثبت أن المستودع الحالي **ليس موسوماً كـ Fork** في بيانات GitHub (`fork: false`)، لكنه يحمل تاريخ المصدر الأصلي: رأس فرع `main` في المستودع المحلي هو commit `207eee0dae442a642844c1de9bd7a1574d17c95e`، وهو commit موجود في المستودع الأصلي نفسه.
 
-## 🔌 See the leading Postiz features
+بالتالي، الوصف الأدق للحالة هو: **مستودع مستقل على GitHub يحتوي نسخة/استنساخاً من مصدر Postiz مع تاريخ upstream محفوظ**، وليس منتجاً مستقلاً طوره M.GH.AL من الصفر. لا يُعد عدم ظهور كلمة Fork دليلاً على استقلال حقوق الملكية الفكرية.
 
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=BdsCVvEYgHU" target="_blank">
-    <img alt="Postiz" src="https://github.com/user-attachments/assets/8b9b7939-da1a-4be5-95be-42c6fce772de" />
-  </a>
-</p>
+### 3. المشكلة والأهداف
 
-## ✨ Features
+الرؤية المستقبلية هي بناء منتج أتمتة رقمية مستقل ضمن منظومة M.GH.AL، يستفيد من دراسة التجربة الحالية، ثم يفصل تدريجياً المكونات المستقلة عن المكونات الموروثة، مع احترام التراخيص وحقوق المؤلفين.
 
-| ![Image 1](https://github.com/user-attachments/assets/a27ee220-beb7-4c7e-8c1b-2c44301f82ef) | ![Image 2](https://github.com/user-attachments/assets/eb5f5f15-ed90-47fc-811c-03ccba6fa8a2) |
-| ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| ![Image 3](https://github.com/user-attachments/assets/d51786ee-ddd8-4ef8-8138-5192e9cfe7c3) | ![Image 4](https://github.com/user-attachments/assets/91f83c89-22f6-43d6-b7aa-d2d3378289fb) |
+الأهداف الحالية للتوثيق:
+- إظهار الأصل البرمجي بوضوح.
+- الحفاظ على إشعارات حقوق النشر والترخيص.
+- منع الخلط بين وظائف Postiz الموجودة في المصدر وبين وظائف طورها M.GH.AL.
+- وضع خطة تحول تدريجية قابلة للتدقيق القانوني والتقني.
 
-### Our Sponsors
+### 4. المستخدمون المستهدفون
 
-| Sponsor |                                  Logo                                   | Description     |
-|---------|:-----------------------------------------------------------------------:|-----------------|
-| [Hostinger](https://www.hostinger.com/vps/docker/postiz?ref=postiz) | <img src=".github/sponsors/hostinger.png" alt="Hostinger" width="500"/> | Hostinger is on a mission to make online success possible for anyone – from developers to aspiring bloggers and business owners |
-| [Virlo](https://dev.virlo.ai/?ref=postiz) | <img src="https://github.com/user-attachments/assets/25182598-5344-45fc-b9cd-e4cfa16aabfd" alt="Virlo" width="500"/> | Virlo is the #1 social media trend spotting and all-in-one GTM tool for teams leveraging short-form video |
-| [ChatbotX](https://chatbotx.io/?ref=postiz) | <img src="https://github.com/user-attachments/assets/0aa6b058-9a64-46d3-bc26-337abc51737d" alt="ChatbotX" width="500"/> | The ManyChat alternative that you can self-host, white-label, and resell to your clients. Bring your own OpenClaw, Hermes, or Claude agents! |
-| [RapidProxy](https://www.rapidproxy.io/?ref=postiz) | <img width="700" height="412" alt="WP-PROXY-THUMBNAIL-41" src="https://github.com/user-attachments/assets/6cf5b2c9-2687-4181-8964-2e7b90eace4f" /> | RapidProxy provides 90M+ residential IPs for social media, browser automation, and AI workflows, with smart rotation and stable sessions. From $0.55/GB; use RAPID10 for 10% off.
+المستخدمون المستهدفون مستقبلاً هم الأفراد والفرق التي تحتاج إلى إدارة تدفقات المحتوى والتكاملات والأتمتة. هذا توصيف للرؤية المستهدفة، وليس إعلاناً عن منتج M.GH.AL مستقل متاح حالياً.
 
+### 5. الميزات المثبتة في شجرة المصدر
 
-# Intro
+تحتوي شجرة المصدر على تطبيق واجهة Next.js، وخدمات NestJS، ومخطط Prisma/PostgreSQL، ومكونات تكامل اجتماعي، وأدوات/تطبيقات مساعدة، وامتداد متصفح. كما تحتوي ملفات المصدر على وحدات مرتبطة بالمحتوى والمنشورات والوسائط والتحليلات والمصادقة والاشتراكات والـ webhooks وواجهات API.
 
-- Schedule all your social media posts (many AI features)
-- Measure your work with analytics.
-- Collaborate with other team members to exchange or buy posts.
-- Invite your team members to collaborate, comment, and schedule posts.
-- Perfect for automation (API) with platforms like N8N, Make.com, Zapier, etc.
+**التصنيف:** Source Present — Inherited from Postiz — Runtime Not Independently Verified.
 
-## Tech Stack
+لا يعني وجود controller أو provider أو schema أن الميزة تعمل في نشر M.GH.AL أو أنها خضعت لاختبارات مستقلة في هذه الدفعة. لم يتم تشغيل التطبيق أو إجراء اختبارات البناء والتكامل ضمن هذا التغيير التوثيقي.
 
-- Pnpm workspaces (Monorepo)
-- NextJS (React)
-- NestJS
-- Prisma (Default to PostgreSQL)
+### 6. المعمارية الحالية
+
+المستودع Monorepo باستخدام pnpm workspaces. الملفات التي تمت مراجعتها تثبت المكونات التالية:
+
+- `apps/frontend`: واجهة Next.js.
+- `apps/backend`: API وخدمات NestJS.
+- `apps/orchestrator`: خدمة تنسيق مستقلة ضمن شجرة المصدر.
+- `apps/commands`: تطبيق أوامر ومهام.
+- `apps/extension`: امتداد متصفح.
+- `libraries/nestjs-libraries`: مكتبات مشتركة، ومنها Prisma schema وRedis وintegrations.
+- `libraries/react-shared-libraries`: مكونات React مشتركة.
+- PostgreSQL عبر Prisma، وRedis، وTemporal ضمن الاعتماديات وإعدادات التشغيل الموجودة.
+
+![Postiz inherited source architecture](docs/diagrams/inherited-architecture.svg)
+
+هذا المخطط يصف خريطة المكونات الظاهرة في المستودع، ولا يثبت أن كل خدمة قد شُغّلت أو تم نشرها بنجاح.
+
+### 7. المكدس التقني
+
+- Node.js: `>=22.12.0 <23.0.0`
+- pnpm: `10.6.1`
+- TypeScript
+- Next.js / React للواجهة
+- NestJS لخدمات الخلفية
+- Prisma ORM وPostgreSQL
+- Redis
 - Temporal
-- Resend (email notifications)
+- Jest وJest JUnit reporting
+- Docker Compose وRailway configuration موجودان في المستودع
 
-## Quick Start
+إصدار المشروع المسجل في `version.txt` عند المراجعة: `v1.47.0`. هذا رقم ملف المصدر المحلي، وليس ادعاءً بأنه أحدث إصدار upstream.
 
-To have the project up and running, please follow the [Quick Start Guide](https://docs.postiz.com/quickstart)
+### 8. قاعدة البيانات والبيانات
 
-## Sponsor Postiz
+مخطط Prisma موجود في `libraries/nestjs-libraries/src/database/prisma/schema.prisma` ويستخدم PostgreSQL. يتضمن كيانات مثل Organization وUser وUserOrganization وPost وغيرها. وجود المخطط لا يثبت اتصال قاعدة بيانات تشغيلية أو تطبيق migrations على بيئة نشر.
 
-We now offer a few options to sponsor Postiz:
-- Just a donation: You like what we are building, and want to buy us some coffee so we can build faster.
-- Main repository: Get your logo with a backlink from the main Postiz repository. Postiz has over 7M downloads and 20k views per month.
+### 9. الأمن والتكاملات
 
-Link: https://opencollective.com/postiz
+تتضمن شجرة المصدر وحدات للمصادقة والصلاحيات وOAuth والتكاملات الاجتماعية وwebhooks ورفع الملفات. لم يتم تنفيذ مراجعة أمنية شاملة لكل endpoint أو provider أو إعداد نشر في هذه الدفعة. لا تضع أسراراً حقيقية في ملفات البيئة أو المستودع، ولا تشغّل ملفات Docker أو أوامر Prisma التي قد تعدل بيانات مشتركة ضمن مراجعة التوثيق.
 
- <br />
-  <br />
+### 10. الاختبارات والتحقق
 
-## Postiz Cloud vs. Open-source
+يوجد إعداد Jest في الجذر، وملف `reports/junit.xml`، وإعدادات CI متعددة. لم يتم تشغيل `pnpm install` أو `pnpm test` أو build في هذه الدفعة، لذلك لا توجد نتيجة اختبار جديدة يمكن نسبها إلى هذا التغيير.
 
-Choose [Postiz Cloud](https://postiz.com/) for a fully managed experience, or deploy Postiz Open-source on your own infrastructure. Both provide the same core Postiz product and features.
+### 11. حالة التشغيل والنشر
 
-We do not "gate" features or limit the license.
+- لا يوجد عنوان إنتاج خاص بنسخة M.GH.AL تم التحقق منه في هذه المراجعة.
+- ملفات Docker Compose وRailway تمثل إعدادات موجودة في المصدر؛ لا تثبت أن بيئة M.GH.AL تعمل حالياً.
+- الفرع الافتراضي المعرّف في إعدادات GitHub للمستودع هو `dependabot/npm_and_yarn/npm_and_yarn-0b6ad11b3f` وليس `main`. لم يتم تغيير إعدادات المستودع ضمن هذه الدفعة.
+- فرع `main` المحلي يحمل snapshot من upstream عند commit `207eee0` بتاريخ 2026-11-02، بينما رأس upstream الحالي الذي تمت مراجعته بتاريخ 2026-12-10 هو `630f52f`. هذا يعني أن المصدر المحلي ليس أحدث حالة upstream.
 
-The main difference is the infrastructure you need to own, approval from social media providers, and deployment that might be hard at times (let your LLM deploy it)
+### 12. الملكية الفكرية والترخيص
 
-| Area | Postiz Cloud | Postiz Open-source (self-hosted) |
-|---|---|---|
-| **Cost** | Subscription per plan, 7-day free trial | Free forever (AGPL-3.0); you pay only for your own infra |
-| **Setup time** | Sign up and connect channels in minutes | Deploy with Docker / Coolify / Railway / any VPS; you configure Postgres, Redis, storage and env vars |
-| **Hosting & data** | Hosted by Postiz; data stored in our infrastructure | Runs on your own server; data never leaves your environment |
-| **Social platform apps** | Pre-approved apps for every channel, ready to use | You create your own developer apps on each platform and go through their approval (Meta, YouTube, TikTok can take weeks) |
-| **Channels** | Limited by plan tier | Unlimited, every supported provider |
-| **Posts per month** | Limited by plan tier | Unlimited |
-| **Team members** | Limited by plan tier | Unlimited |
-| **Scheduling, calendar views, cross-posting, repeated posts, post comments & delays, sets, signatures** | Included | Included |
-| **Internal & Global Plugs, RSS auto-post, customer groups** | Included per plan | Included |
-| **Analytics** | Included per plan | Included (requires your own app credentials with analytics scopes) |
-| **AI Copilot, AI images, AI videos** | Included with monthly quotas per plan; keys managed by Postiz | Available if you bring your own OpenAI (and other provider) API keys; no quota, you pay the provider |
-| **AI video clipping** | Included with monthly clipping minutes per plan | Requires your own provider keys and extra configuration |
-| **Smart Agent** | Included per plan | Available with your own LLM key |
-| **Public API & webhooks** | Included per plan | Included |
-| **Agentic surfaces (MCP, CLI, Claude / ChatGPT / Codex / OpenClaw / Cursor connectors)** | Included, hosted MCP endpoint | Included, you point the MCP / CLI at your own instance |
-| **Custom integrations** | Included per plan | Included; you can also modify the code and add providers |
-| **Updates & maintenance** | Automatic, zero downtime for you | You pull new images and run migrations yourself |
-| **Uptime, backups, security patches** | Managed by Postiz | Your responsibility |
-| **Support** | Priority support via Discord / email per plan | Community support on Discord and GitHub |
-| **Source access & customization** | No (SaaS) | Full source code, fork and modify freely under AGPL |
-| **Compliance / data residency** | Postiz-controlled regions | Any region or air-gapped environment you choose |
+**الترخيص الأساسي الموجود في الجذر: GNU Affero General Public License v3.0 (AGPL-3.0).**
 
-<br />
-<br />
-  
-## Postiz Compliance
+لا تمنح إعادة تسمية المشروع أو تغيير الواجهة أو ترتيب الملفات M.GH.AL ملكية حصرية لكود Postiz. الاستخدام التجاري مسموح من حيث المبدأ بموجب AGPL، لكنه لا يلغي شروط الترخيص.
 
-- This GitHub repository contains the open-source, self-hosted edition of Postiz. Postiz is also available as Postiz Cloud, a fully managed service at postiz.com.
-- Postiz hosted service uses official, platform-approved OAuth flows.
-- Postiz does not automate or scrape content from social media platforms.
-- Postiz does not collect, store, or proxy API keys or access tokens from users.
-- Postiz never asks users to paste API keys into our hosted product.
-- Postiz users always authenticate directly with the social platform (e.g., X, Discord, etc.), ensuring platform compliance and data privacy.
+عند توزيع نسخة مشتقة أو تعديلها:
+- يجب الحفاظ على إشعارات حقوق النشر والترخيص والإشعارات القانونية ذات الصلة.
+- يجب توضيح التعديلات وتاريخها وفق متطلبات AGPL عند انطباقها.
+- يجب توفير Corresponding Source وفق شروط الترخيص عند نقل/توزيع العمل المشمول.
+- المادة 13 تتطلب إتاحة مصدر النسخة المعدلة للمستخدمين الذين يتفاعلون معها عن بُعد عبر الشبكة، إذا كانت النسخة المعدلة تدعم ذلك.
+- لا يجوز فرض قيود إضافية تمنع المستفيدين من ممارسة الحقوق التي يمنحها AGPL.
 
-## License
+**ملاحظة تستلزم مراجعة قانونية:** ملفات `apps/backend/package.json`, `apps/frontend/package.json`, `apps/orchestrator/package.json`, و`apps/commands/package.json` تحتوي بيانات `license: ISC`، بينما ملف LICENSE الجذري وبيانات المستودع يحددان AGPL-3.0. هذه البيانات غير متسقة ويجب تحليل نطاق كل حزمة ومصدرها قبل أي إصدار أو إعادة ترخيص. لا نعتبر حقل package.json وحده دليلاً كافياً على إمكانية فصل الحقوق.
 
-This repository's source code is available under the [AGPL-3.0 license](LICENSE).
+كما توجد ملفات `CCLA.md` و`ICLA.md` الأصلية المرتبطة باتفاقيات مساهمي GitroomHQ. وجودها في المستودع لا يثبت أن صاحب هذا الحساب وقّعها أو نقل حقوق أي مساهمة.
 
-<br /><br />
+### 13. Original Project & Open-Source Acknowledgment
 
-<p align="center">
-  <img src="https://github.com/snyk-labs/secure-developer-sample-repo/raw/main/badge_full.svg" alt="Secure Developer Badge Full" width="150">
-</p>
+- **Original project:** Postiz
+- **Original repository:** [https://github.com/gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app)
+- **Original organization / maintainers:** [GitroomHQ](https://github.com/gitroomhq) and the upstream contributor community.
+- **Contributor attribution:** upstream history includes commits authored by Gilad Resisi; this is not an exhaustive author list.
+- **Original license:** [GNU AGPL v3.0](https://github.com/gitroomhq/postiz-app/blob/main/LICENSE)
+- **Local source snapshot:** commit `207eee0dae442a642844c1de9bd7a1574d17c95e` (2026-11-02).
+- **Current upstream head checked:** `630f52f10510a713390281c2767f8bc776834000` (2026-12-10).
+- **Original upstream documentation:** [Postiz docs](https://docs.postiz.com/).
+- **Modification history:** no independently developed M.GH.AL application modules were verified in the inspected `main` snapshot. Dependabot branch changes are dependency maintenance, not proof of original M.GH.AL product modules.
+- **Third-party notices:** preserve `LICENSE`, `CCLA.md`, `ICLA.md`, existing source headers, submodule notices, and all dependency license notices. A complete transitive dependency license inventory has not yet been generated.
+
+### 14. M.GH.AL Digital Automation — Independent Product Evolution
+
+هذه خطة مستقبلية فقط؛ لم تتم إعادة كتابة الكود أو تغيير المعمارية في هذه الدفعة.
+
+1. جرد الملفات والمكونات الموروثة من Postiz وربطها بمصدرها.
+2. تدقيق التبعيات والتراخيص وملفات contributor agreements.
+3. تعريف حدود النطاق بين المصدر الموروث والمكونات الجديدة.
+4. تصميم معمارية منتج M.GH.AL المستهدف دون نسخ مكونات محمية خارج نطاق الترخيص.
+5. بناء وحدات مستقلة جديدة على مراحل مع سجل منشأ ومراجعة حقوق.
+6. توثيق عقود API ونماذج البيانات والتكاملات.
+7. إضافة اختبارات مستقلة ومراجعة أمن وأداء.
+8. إعداد استراتيجية إصدار وتوزيع متوافقة مع AGPL والمكونات الأخرى.
+9. تقييم نموذج تجاري لا يدّعي ملكية حصرية للأجزاء المشتقة.
+
+### 15. استراتيجية الملكية والترخيص
+
+يجب تصنيف كل وحدة مستقبلية إلى:
+- Original Open-Source Components.
+- Modified Upstream Components.
+- Independently Developed Components.
+- New Original Modules.
+- Third-Party Dependencies.
+
+لا يصدر أي إعلان عن ترخيص تجاري حصري للكود المشتق من AGPL. لا يمكن فصل مكون أو ترخيصه بشكل مستقل لمجرد وضعه في مجلد منفصل؛ يلزم تقييم الاستقلال التقني والقانوني وحدود العمل المشتق، مع مراجعة محامٍ مختص بالملكية الفكرية والبرمجيات مفتوحة المصدر قبل إطلاق نموذج تجاري.
+
+### 16. خارطة الطريق
+
+المراحل والاعتماديات ومعايير القبول وتقديرات الجهد في [خطة التطور المستقل](docs/PRODUCT-EVOLUTION-ROADMAP.md). لا توجد تواريخ تسليم معتمدة مثبتة؛ جميع Target Dates مسجلة `TBD — Awaiting Owner Confirmation`.
+
+### 17. التثبيت والإعداد والتطوير
+
+لا تعتمد هذه الوثيقة كدليل تشغيل إنتاجي. ابدأ من [دليل Postiz الأصلي](https://docs.postiz.com/) وراجع `.env.example` وملفات Docker في نسخة محلية معزولة. لا تشغّل أوامر `prisma db push` أو `prisma-reset` على أي قاعدة مشتركة أو إنتاجية. لم يتم إجراء تثبيت أو تشغيل أو تعديل بيانات ضمن هذه الدفعة.
+
+### 18. الصور والرسومات
+
+- غلاف تعريف M.GH.AL: [assets/mghal-digital-automation-cover.svg](assets/mghal-digital-automation-cover.svg)
+- خريطة المعمارية الموروثة: [docs/diagrams/inherited-architecture.svg](docs/diagrams/inherited-architecture.svg)
+- لقطات Postiz الموجودة في المستودع محفوظة كما هي داخل `.github/assets/`. هذه صور للمصدر الأصلي وليست لواجهة منتج M.GH.AL مستقلة.
+
+### 19. روابط المشروع والمطور
+
+- [M.GH.AL Digital Automation repository](https://github.com/mghalaosimi-web/mghal-digital-automation)
+- [Original Postiz repository](https://github.com/gitroomhq/postiz-app)
+- [M.GH.AL GitHub](https://github.com/mghalaosimi-web)
+- [Official Portfolio](https://mghalaosimi-web.vercel.app)
+- [LinkedIn](https://www.linkedin.com/in/mohammed-alaosimi-038155443/)
+- [ORCID](https://orcid.org/0009-0000-6007-3170)
+- [Credly](https://www.credly.com/users/mohammed-ghaleb-al-aosimi)
+
+---
+
+## English
+
+### 1. Project Identity
+
+- **M.GH.AL ecosystem name:** M.GH.AL Digital Automation
+- **Current software origin:** Postiz
+- **Repository owner:** M.GH.AL GitHub account
+- **Original source:** [GitroomHQ / postiz-app](https://github.com/gitroomhq/postiz-app)
+- **Root repository license:** GNU AGPL v3.0
+- **Status:** inherited open-source source snapshot; independent restructuring is planned, not implemented.
+- **Ecosystem:** Part of the M.GH.AL Ecosystem
+
+### 2. Overview and Background
+
+This repository is connected to Postiz, an open-source social content management and scheduling platform. GitHub repository metadata reports `fork: false`, but the source lineage is directly evidenced: the local `main` head is commit `207eee0dae442a642844c1de9bd7a1574d17c95e`, which also exists in the original upstream repository.
+
+The precise description is therefore: **a standalone GitHub repository containing a copy/clone of Postiz source with upstream history preserved**, not an independently authored M.GH.AL product. The absence of GitHub's Fork flag does not establish independent intellectual-property ownership.
+
+### 3. Problem and Objectives
+
+The future direction is to evolve toward an independent digital automation product under the M.GH.AL ecosystem, using the current codebase as a subject for technical study while gradually separating original modules from inherited components and preserving all applicable licenses and author rights.
+
+This documentation establishes provenance, prevents inherited Postiz capabilities from being presented as M.GH.AL-authored features, and defines a staged, reviewable evolution path.
+
+### 4. Target Users
+
+The future product direction targets individuals and teams managing content workflows, integrations, and automation. This is a future target-market description, not a claim that an independent M.GH.AL product is currently available.
+
+### 5. Source-Present Capabilities
+
+The repository tree contains a Next.js frontend, NestJS services, Prisma/PostgreSQL schema, social integration modules, helper applications, and a browser extension. Source areas include posts/content, media, analytics, authentication, subscriptions, webhooks, and API surfaces.
+
+**Classification:** Source Present — Inherited from Postiz — Runtime Not Independently Verified.
+
+The presence of a controller, provider, or schema does not prove that a feature is working in an M.GH.AL deployment or independently tested in this documentation batch. No application build, installation, or integration suite was run for this documentation-only change.
+
+### 6. Current Architecture
+
+The codebase is a pnpm-workspaces monorepo. Inspected source manifests and paths identify:
+
+- `apps/frontend`: Next.js frontend.
+- `apps/backend`: NestJS API and services.
+- `apps/orchestrator`: orchestration application.
+- `apps/commands`: command/task application.
+- `apps/extension`: browser extension.
+- `libraries/nestjs-libraries`: shared backend libraries, including Prisma schema, Redis, and integrations.
+- `libraries/react-shared-libraries`: shared React components.
+- PostgreSQL via Prisma, Redis, and Temporal dependencies/configuration.
+
+![Inherited Postiz source architecture](docs/diagrams/inherited-architecture.svg)
+
+This is a source-level component map, not proof that every service has been deployed or successfully operated.
+
+### 7. Technology Stack
+
+- Node.js `>=22.12.0 <23.0.0`
+- pnpm `10.6.1`
+- TypeScript
+- Next.js / React
+- NestJS
+- Prisma ORM and PostgreSQL
+- Redis
+- Temporal
+- Jest and JUnit reporting
+- Docker Compose and Railway configuration are present
+
+The local `version.txt` contains `v1.47.0`. This is the local source marker, not a claim that the snapshot is the latest upstream release.
+
+### 8. Database Design
+
+The Prisma schema is located at `libraries/nestjs-libraries/src/database/prisma/schema.prisma` and targets PostgreSQL. It includes models such as Organization, User, UserOrganization, and Post. A schema file does not prove a live database connection or successful migrations in a deployment.
+
+### 9. Security and Integrations
+
+The source tree includes authentication, permission, OAuth, social integration, webhook, and upload modules. This documentation batch did not perform a comprehensive security audit of every endpoint, provider, or deployment configuration. Do not commit real secrets or run database-changing Docker/Prisma commands against shared environments.
+
+### 10. Testing and Verification
+
+The root includes Jest configuration and JUnit reporting artifacts, along with multiple CI workflows. No `pnpm install`, `pnpm test`, or build command was run in this documentation batch; therefore no new test result is claimed.
+
+### 11. Operational and Deployment Status
+
+- No M.GH.AL production URL was verified during this review.
+- Docker Compose and Railway files are source configuration, not proof of a running M.GH.AL environment.
+- GitHub currently designates `dependabot/npm_and_yarn/npm_and_yarn-0b6ad11b3f` as the repository default branch, not `main`. Repository settings were not changed.
+- Local `main` is an upstream snapshot at commit `207eee0` from 2026-11-02; the upstream head checked on 2026-12-10 is `630f52f`. The local source is not the latest upstream state.
+
+### 12. Intellectual Property and Licensing
+
+**The root license file is GNU Affero General Public License v3.0 (AGPL-3.0).**
+
+Renaming the project, changing the UI, or rearranging files does not grant M.GH.AL exclusive ownership of Postiz code. AGPL permits commercial use, but commercial activity does not remove the license conditions.
+
+For covered modified versions:
+- Preserve copyright, license, and applicable legal notices.
+- Prominently identify modifications and their dates where required.
+- Provide Corresponding Source under the applicable AGPL conditions when conveying covered work.
+- Section 13 requires an opportunity to obtain the Corresponding Source for a modified version interacting with users remotely over a network, when that version supports such interaction.
+- Do not impose further restrictions that prevent recipients from exercising AGPL rights.
+
+**Legal review required:** `apps/backend/package.json`, `apps/frontend/package.json`, `apps/orchestrator/package.json`, and `apps/commands/package.json` contain `license: ISC` metadata, while the root LICENSE and repository metadata identify AGPL-3.0. This inconsistency requires package-by-package provenance and licensing analysis before any release or relicensing. A package.json field alone is not sufficient evidence that a component can be separated and relicensed.
+
+The repository also contains upstream `CCLA.md` and `ICLA.md` contributor agreement documents. Their presence does not prove that this account owner signed them or assigned rights in any contribution.
+
+### 13. Original Project & Open-Source Acknowledgment
+
+- **Original project:** Postiz
+- **Original repository:** [https://github.com/gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app)
+- **Original organization / maintainers:** [GitRoomHQ](https://github.com/gitroomhq) and the upstream contributor community.
+- **Contributor attribution:** upstream history includes commits authored by Gilad Resisi; this is not an exhaustive author list.
+- **Original license:** [GNU AGPL v3.0](https://github.com/gitroomhq/postiz-app/blob/main/LICENSE)
+- **Local source snapshot:** commit `207eee0dae442a642844c1de9bd7a1574d17c95e` (2026-11-02).
+- **Upstream head checked:** `630f52f10510a713390281c2767f8bc776834000` (2026-12-10).
+- **Upstream documentation:** [Postiz docs](https://docs.postiz.com/).
+- **Modification history:** no independently developed M.GH.AL application modules were verified in the inspected `main` snapshot. Dependabot dependency updates are maintenance changes, not evidence of original M.GH.AL product modules.
+- **Third-party notices:** preserve `LICENSE`, `CCLA.md`, `ICLA.md`, source headers, submodule notices, and dependency notices. A complete transitive dependency-license inventory has not yet been generated.
+
+### 14. M.GH.AL Digital Automation — Independent Product Evolution
+
+This is a future plan only. No source rewrite or architecture change was performed in this batch.
+
+1. Inventory inherited files and components and map them to upstream provenance.
+2. Audit dependencies, licenses, and contributor agreements.
+3. Define boundaries between inherited source and new original components.
+4. Design the target M.GH.AL product architecture without copying protected components outside license scope.
+5. Develop new independent modules incrementally with provenance and rights records.
+6. Document API contracts, data models, and integration boundaries.
+7. Add independent tests and security/performance reviews.
+8. Establish a release and distribution strategy compatible with AGPL and all other component licenses.
+9. Evaluate a commercial model that does not claim exclusive ownership of AGPL-derived code.
+
+### 15. Ownership and Licensing Strategy
+
+Every future component must be classified as one of:
+- Original Open-Source Components.
+- Modified Upstream Components.
+- Independently Developed Components.
+- New Original Modules.
+- Third-Party Dependencies.
+
+Do not announce an exclusive commercial license for AGPL-derived code. A module does not become separately licensable merely because it is placed in a separate folder. Technical independence, derivative-work boundaries, and rights ownership require a qualified open-source/IP legal review before a commercial launch.
+
+### 16. Roadmap
+
+Phases, dependencies, acceptance criteria, effort estimates, and target-date policy are in [Product Evolution Roadmap](docs/PRODUCT-EVOLUTION-ROADMAP.md). No approved delivery dates were verified; all target dates are `TBD — Awaiting Owner Confirmation`.
+
+### 17. Installation, Configuration, and Development
+
+This document is not a production deployment guide. Start with [official Postiz documentation](https://docs.postiz.com/) and inspect `.env.example` and Docker files in an isolated local environment. Never run `prisma db push` or `prisma-reset` against a shared or production database. No installation, runtime, or database operation was performed in this batch.
+
+### 18. Screenshots and Diagrams
+
+The following images are existing Postiz upstream screenshots retained in the repository. They document the inherited source UI only; they are **not screenshots of an independently branded M.GH.AL product**.
+
+![Original Postiz upstream interface — screenshot 002](.github/assets/screen-002.png)
+
+![Original Postiz upstream interface — screenshot 003](.github/assets/screen-003.png)
+
+![Original Postiz upstream interface — screenshot 004](.github/assets/screen-004.png)
+
+- M.GH.AL identification cover: [assets/mghal-digital-automation-cover.svg](assets/mghal-digital-automation-cover.svg)
+- Inherited architecture map: [docs/diagrams/inherited-architecture.svg](docs/diagrams/inherited-architecture.svg)
+- Existing screenshots remain unchanged under `.github/assets/`.
+### 19. Project and Developer Links
+
+- [M.GH.AL Digital Automation repository](https://github.com/mghalaosimi-web/mghal-digital-automation)
+- [Original Postiz repository](https://github.com/gitroomhq/postiz-app)
+- [M.GH.AL GitHub](https://github.com/mghalaosimi-web)
+- [Official Portfolio](https://mghalaosimi-web.vercel.app)
+- [LinkedIn](https://www.linkedin.com/in/mohammed-alaosimi-038155443/)
+- [ORCID](https://orcid.org/0009-0000-6007-3170)
+- [Credly](https://www.credly.com/users/mohammed-ghaleb-al-aosimi)
+
+---
+
+<p align="center"><strong>Part of the M.GH.AL Ecosystem</strong></p>
+<p align="center">Developed and maintained under the M.GH.AL technology ecosystem by Mohammed Ghaleb Alaosimi.</p>
+<p align="center">جزء من منظومة M.GH.AL التقنية — تطوير وصيانة Mohammed Ghaleb Alaosimi.</p>

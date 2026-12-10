@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="760" viewBox="0 0 1300 760" role="img" aria-labelledby="title desc">
+<title id="title">Postiz inherited source architecture map</title><desc id="desc">Source-level monorepo map of frontend, backend, orchestrator, commands, browser extension, shared libraries, PostgreSQL, Redis, Temporal, and external social APIs.</desc>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#D4AF37"/></marker></defs>
+<rect width="1300" height="760" rx="24" fill="#0B1220"/><text x="55" y="58" fill="#D4AF37" font-family="Arial" font-size="28" font-weight="700">POSTIZ — INHERITED SOURCE COMPONENT MAP</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="55" y="130" width="245" height="100" rx="15" fill="#172B4D" stroke="#D4AF37"/><text x="177" y="170" fill="#FFF" font-size="20">apps/frontend</text><text x="177" y="200" fill="#C7D0DF" font-size="15">Next.js / React</text>
+<rect x="385" y="130" width="245" height="100" rx="15" fill="#172B4D" stroke="#D4AF37"/><text x="507" y="170" fill="#FFF" font-size="20">apps/backend</text><text x="507" y="200" fill="#C7D0DF" font-size="15">NestJS API</text>
+<rect x="715" y="130" width="245" height="100" rx="15" fill="#172B4D" stroke="#D4AF37"/><text x="837" y="170" fill="#FFF" font-size="20">apps/orchestrator</text><text x="837" y="200" fill="#C7D0DF" font-size="15">NestJS orchestration app</text>
+<rect x="1045" y="130" width="200" height="100" rx="15" fill="#172B4D" stroke="#D4AF37"/><text x="1145" y="170" fill="#FFF" font-size="20">apps/commands</text><text x="1145" y="200" fill="#C7D0DF" font-size="15">Tasks / commands</text>
+<rect x="55" y="340" width="245" height="100" rx="15" fill="#263247" stroke="#8A97A8"/><text x="177" y="380" fill="#FFF" font-size="19">apps/extension</text><text x="177" y="410" fill="#C7D0DF" font-size="15">Browser extension</text>
+<rect x="385" y="340" width="575" height="100" rx="15" fill="#172B4D" stroke="#D4AF37"/><text x="672" y="380" fill="#FFF" font-size="20">libraries/*</text><text x="672" y="410" fill="#C7D0DF" font-size="15">NestJS / React shared libraries, Prisma, integrations</text>
+<rect x="55" y="555" width="245" height="100" rx="15" fill="#172B4D" stroke="#D4AF37"/><text x="177" y="595" fill="#FFF" font-size="20">PostgreSQL</text><text x="177" y="625" fill="#C7D0DF" font-size="15">Prisma data layer</text>
+<rect x="385" y="555" width="245" height="100" rx="15" fill="#172B4D" stroke="#D4AF37"/><text x="507" y="595" fill="#FFF" font-size="20">Redis</text><text x="507" y="625" fill="#C7D0DF" font-size="15">Cache / queue dependencies</text>
+<rect x="715" y="555" width="245" height="100" rx="15" fill="#172B4D" stroke="#D4AF37"/><text x="837" y="595" fill="#FFF" font-size="20">Temporal</text><text x="837" y="625" fill="#C7D0DF" font-size="15">Workflow runtime dependency</text>
+<rect x="1045" y="555" width="200" height="100" rx="15" fill="#263247" stroke="#8A97A8"/><text x="1145" y="595" fill="#FFF" font-size="18">External APIs</text><text x="1145" y="625" fill="#C7D0DF" font-size="14">Social / OAuth providers</text>
+</g>
+<g stroke="#D4AF37" stroke-width="3" fill="none" marker-end="url(#a)"><path d="M300 180H385"/><path d="M630 180H715"/><path d="M960 180H1045"/><path d="M507 230V340"/><path d="M837 230V340"/><path d="M507 440V555"/><path d="M672 440V555"/><path d="M837 440V555"/><path d="M960 390C1040 390 1040 605 1045 605"/><path d="M177 230V340"/></g>
+<text x="55" y="710" fill="#C7D0DF" font-family="Arial" font-size="16">Source map only — connections and runtime health require independent deployment verification.</text></svg>

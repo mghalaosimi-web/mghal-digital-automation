@@ -67,7 +67,7 @@
 
 ### 7. المكدس التقني
 
-- Node.js: `>=22.12.0 <23.0.0`
+- Node.js: root `package.json` declares `22.23.4`; the inspected CI job uses `22.12.0`, while the legacy Volta field still says `20.17.0`. Align these before a reproducible release.
 - pnpm: `10.6.1`
 - TypeScript
 - Next.js / React للواجهة
@@ -78,7 +78,7 @@
 - Jest وJest JUnit reporting
 - Docker Compose وRailway configuration موجودان في المستودع
 
-إصدار المشروع المسجل في `version.txt` عند المراجعة: `v1.47.0`. هذا رقم ملف المصدر المحلي، وليس ادعاءً بأنه أحدث إصدار upstream.
+إصدار المشروع المسجل في `version.txt` عند المراجعة: `v1.47.0`، بينما `package.json` الجذري يعلن `1.0.0`. يجب توحيد مصدر الإصدار قبل إصدار نسخة M.GH.AL. هذا رقم ملف المصدر المحلي، وليس ادعاءً بأنه أحدث إصدار upstream.
 
 ### 8. قاعدة البيانات والبيانات
 
@@ -246,7 +246,7 @@ This is a source-level component map, not proof that every service has been depl
 - Jest and JUnit reporting
 - Docker Compose and Railway configuration are present
 
-The local `version.txt` contains `v1.47.0`. This is the local source marker, not a claim that the snapshot is the latest upstream release.
+The local `version.txt` contains `v1.47.0`, while the root `package.json` declares `1.0.0`. Align the release-version source before issuing an M.GH.AL release. This is the local source marker, not a claim that the snapshot is the latest upstream release.
 
 ### 8. Database Design
 

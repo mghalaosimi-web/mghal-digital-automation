@@ -332,10 +332,17 @@ This document is not a production deployment guide. Start with [official Postiz 
 
 ### 18. Screenshots and Diagrams
 
+The following images are existing Postiz upstream screenshots retained in the repository. They document the inherited source UI only; they are **not screenshots of an independently branded M.GH.AL product**.
+
+![Original Postiz upstream interface — screenshot 002](.github/assets/screen-002.png)
+
+![Original Postiz upstream interface — screenshot 003](.github/assets/screen-003.png)
+
+![Original Postiz upstream interface — screenshot 004](.github/assets/screen-004.png)
+
 - M.GH.AL identification cover: [assets/mghal-digital-automation-cover.svg](assets/mghal-digital-automation-cover.svg)
 - Inherited architecture map: [docs/diagrams/inherited-architecture.svg](docs/diagrams/inherited-architecture.svg)
-- Existing Postiz screenshots remain preserved under `.github/assets/`. They depict upstream Postiz, not a separate M.GH.AL product UI.
-
+- Existing screenshots remain unchanged under `.github/assets/`.
 ### 19. Project and Developer Links
 
 - [M.GH.AL Digital Automation repository](https://github.com/mghalaosimi-web/mghal-digital-automation)

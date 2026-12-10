@@ -1,10 +1,6 @@
 <p align="center"><img src="assets/mghal-digital-automation-cover.svg" alt="M.GH.AL Digital Automation — project cover" width="100%"/></p>
 
-<p align="center">
-  ![Source](https://img.shields.io/badge/source-Postiz%20%2F%20GitroomHQ-0B1220?style=flat-square)
-  ![License](https://img.shields.io/badge/license-AGPL--3.0-D4AF37?style=flat-square)
-  ![Status](https://img.shields.io/badge/status-upstream%20snapshot%20%2F%20restructuring%20planned-0B1220?style=flat-square)
-</p>
+![Source](https://img.shields.io/badge/source-Postiz%20%2F%20GitRoomHQ-0B1220?style=flat-square) ![License](https://img.shields.io/badge/license-AGPL--3.0-D4AF37?style=flat-square) ![Status](https://img.shields.io/badge/status-upstream%20snapshot%20%2F%20restructuring%20planned-0B1220?style=flat-square)
 
 [العربية](#العربية) · [English](#english)
 

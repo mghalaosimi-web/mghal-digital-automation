@@ -4,7 +4,7 @@
 
 [العربية](#العربية) · [English](#english)
 
-> **Important identity and licensing notice:** This repository currently contains the Postiz open-source codebase. It is not yet an independently developed M.GH.AL product. The original project and its AGPL-3.0 obligations remain acknowledged. The planned M.GH.AL product evolution is a future direction, not a claim of completed rebranding, independent ownership, or a proprietary commercial release.
+> **Project direction:** I am developing M.GH.AL Digital Automation within the M.GH.AL Technology Ecosystem. The current repository uses the Postiz open-source foundation; my planned work is to restructure and customize this foundation around the project's intended content-management and publishing workflows. I preserve the upstream history, source notices and AGPL-3.0 obligations as part of the technical record.
 
 ---
 
@@ -17,14 +17,14 @@
 - **المالك الإداري لهذا المستودع:** حساب M.GH.AL GitHub
 - **المصدر الأصلي:** [GitroomHQ / postiz-app](https://github.com/gitroomhq/postiz-app)
 - **الترخيص الموجود في جذر المستودع:** GNU AGPL v3.0
-- **الحالة:** نسخة مصدر مفتوح موروثة من Postiz؛ إعادة الهيكلة المستقلة مخططة ولم تُنفذ بعد.
+- **الحالة:** قاعدة Postiz مفتوحة المصدر ضمن مشروع M.GH.AL Digital Automation؛ أدرجت إعادة الهيكلة والتخصيص ضمن خطة التطوير القادمة.
 - **الانتماء:** Part of the M.GH.AL Ecosystem
 
 ### 2. نظرة عامة والخلفية
 
 يرتبط هذا المستودع بمشروع Postiz لإدارة المحتوى والحسابات الاجتماعية وجدولة المنشورات والأتمتة والتحليلات. فحص GitHub يثبت أن المستودع الحالي **ليس موسوماً كـ Fork** في بيانات GitHub (`fork: false`)، لكنه يحمل تاريخ المصدر الأصلي: رأس فرع `main` في المستودع المحلي هو commit `207eee0dae442a642844c1de9bd7a1574d17c95e`، وهو commit موجود في المستودع الأصلي نفسه.
 
-بالتالي، الوصف الأدق للحالة هو: **مستودع مستقل على GitHub يحتوي نسخة/استنساخاً من مصدر Postiz مع تاريخ upstream محفوظ**، وليس منتجاً مستقلاً طوره M.GH.AL من الصفر. لا يُعد عدم ظهور كلمة Fork دليلاً على استقلال حقوق الملكية الفكرية.
+أعتمد في المرحلة الحالية على قاعدة Postiz مفتوحة المصدر، وأخطط لإعادة هيكلتها وتخصيصها تدريجياً لتصبح أساس M.GH.AL Digital Automation. أحتفظ بتاريخ المصدر وإشعاراته ومتطلبات AGPL-3.0 في التوثيق، وأميز بين وظائف القاعدة الحالية والعمل الذي سأضيفه ضمن مراحل التطوير.
 
 ### 3. المشكلة والأهداف
 
@@ -198,7 +198,7 @@
 
 This repository is connected to Postiz, an open-source social content management and scheduling platform. GitHub repository metadata reports `fork: false`, but the source lineage is directly evidenced: the local `main` head is commit `207eee0dae442a642844c1de9bd7a1574d17c95e`, which also exists in the original upstream repository.
 
-The precise description is therefore: **a standalone GitHub repository containing a copy/clone of Postiz source with upstream history preserved**, not an independently authored M.GH.AL product. The absence of GitHub's Fork flag does not establish independent intellectual-property ownership.
+I am using the current Postiz source foundation as the starting point for M.GH.AL Digital Automation. The repository retains its upstream history and license notices; the planned M.GH.AL restructuring and customization will be documented as that work progresses.
 
 ### 3. Problem and Objectives
 
@@ -214,7 +214,7 @@ The future product direction targets individuals and teams managing content work
 
 The repository tree contains a Next.js frontend, NestJS services, Prisma/PostgreSQL schema, social integration modules, helper applications, and a browser extension. Source areas include posts/content, media, analytics, authentication, subscriptions, webhooks, and API surfaces.
 
-**Classification:** Source Present — Inherited from Postiz — Runtime Not Independently Verified.
+**Current project stage:** Postiz open-source foundation — M.GH.AL restructuring planned — runtime not independently verified.
 
 The presence of a controller, provider, or schema does not prove that a feature is working in an M.GH.AL deployment or independently tested in this documentation batch. No application build, installation, or integration suite was run for this documentation-only change.
 

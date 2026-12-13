@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/mghal-digital-automation-cover.svg" alt="M.GH.AL Digital Automation — project cover" width="100%"/></p>
 
-![Source](https://img.shields.io/badge/source-Postiz%20%2F%20GitRoomHQ-0B1220?style=flat-square) ![License](https://img.shields.io/badge/license-AGPL--3.0-D4AF37?style=flat-square) ![Status](https://img.shields.io/badge/status-upstream%20snapshot%20%2F%20restructuring%20planned-0B1220?style=flat-square)
+![Source](https://img.shields.io/badge/source-Postiz%20%2F%20GitRoomHQ-0B1220?style=flat-square) ![License](https://img.shields.io/badge/license-AGPL--3.0-D4AF37?style=flat-square) ![Status](https://img.shields.io/badge/status-M.GH.AL%20roadmap%20%2F%20restructuring%20planned-0B1220?style=flat-square)
 
 [العربية](#العربية) · [English](#english)
 
@@ -208,7 +208,7 @@ This documentation establishes provenance, prevents inherited Postiz capabilitie
 
 ### 4. Target Users
 
-The future product direction targets individuals and teams managing content workflows, integrations, and automation. This is a future target-market description, not a claim that an independent M.GH.AL product is currently available.
+The future product direction is aimed at individuals and teams managing content workflows, integrations and automation. This describes the intended market and planned scope for M.GH.AL Digital Automation.
 
 ### 5. Source-Present Capabilities
 
